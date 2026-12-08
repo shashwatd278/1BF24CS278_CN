@@ -1,0 +1,2 @@
+Hello, this is a UDP file transfer experiment.
+This file is sent from the client to the server.
